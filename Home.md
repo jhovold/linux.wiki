@@ -1,1 +1,1 @@
-[Lenovo ThinkPad X13s support](x13s.md)
+[Lenovo ThinkPad X13s](X13s)
