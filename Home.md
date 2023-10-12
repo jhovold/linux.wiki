@@ -1,1 +1,1 @@
-Welcome to the linux wiki!
+[Lenovo ThinkPad X13s support](x13s.md)
