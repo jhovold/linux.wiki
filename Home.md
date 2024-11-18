@@ -1,1 +1,2 @@
-[Lenovo ThinkPad X13s](X13s)
+- [Lenovo ThinkPad T14s (X1E)](T14s)
+- [Lenovo ThinkPad X13s](X13s)
